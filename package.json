@@ -1,0 +1,36 @@
+{
+  "name": "ludo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "author": "Ranjith A V",
+  "scripts": {
+    "dev": "vite --open /test.html",
+    "build": "tsc && vite build",
+    "test": "vitest run",
+    "test:ui": "node tests/ui.mjs",
+    "test:online": "node tests/online.mjs",
+    "test:start": "node tests/start.mjs",
+    "test:feel": "node tests/feel.mjs",
+    "test:cheat": "node tests/cheat.mjs",
+    "test:speed": "npm run build && node tests/speed.mjs",
+    "test:fullscreen": "node tests/fullscreen.mjs",
+    "test:relay": "node tests/online.mjs --relay",
+    "test:live": "npm run build && node tests/live.mjs",
+    "test:install": "npm run build && node tests/install.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/baloo-2": "^6.0.0",
+    "aedes": "^2.2.1",
+    "peer": "^1.0.2",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "ws": "^8.23.4"
+  },
+  "dependencies": {
+    "@fontsource/baloo-chettan-2": "^6.0.0",
+    "peerjs": "^1.5.5"
+  }
+}
