@@ -40,10 +40,6 @@ A game can only be played inside a room that someone has created. There is no so
 - Every player, the creator included, can press "Exit room". The game goes on for the others, and they can come back. Minimising the game does not pause it: the turns of a minimised or disconnected player are played for them until they are back. A minimised player first gets 10 seconds to return. It pauses only when everyone else has pressed "Exit room".
 - Each device keeps the games it was in, and the lobby offers to continue them. If everyone was away, play goes on from the newest copy.
 
-## Developer credit
-
-"Developed by Ranjith A V" appears at the bottom of the lobby on phones and computers, and in the README.
-
 ## Voice messages and emoji
 
 - 21 recorded Malayalam voice clips, sorted by moment: cutting a piece, being cut, no 6, someone too slow, and winning. One tap plays the clip for everyone and shows its words beside the player.
@@ -108,6 +104,3 @@ tests/       rules, connection and chat tests
 - **Fair play without a server.** The host's device runs the game, but every connected phone adds a secret number to each roll and checks each move against the rules. It warns its player if something doesn't fit. It cannot check what happened while it was disconnected, stop players who secretly work together, or stop a host from leaving or refreshing to get another roll.
 - **Cheating:** guests cannot fake dice, but a skilled host could. This is fine among friends.
 
-## What you need to provide
-
-- A GitHub account and a repository name, at step 5.
